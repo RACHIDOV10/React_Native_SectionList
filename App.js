@@ -1,16 +1,15 @@
-import { StatusBar, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import AppFooter from './components/AppFooter';
 import AppHeader from './components/AppHeader';
-import MenuItems from './components/MenuItems';
+import LoginScreen from './LoginScreen';
 
 export default function App() {
   return (
     <>
-      <StatusBar barStyle="light-content" />
       <View style={styles.container}>
         <AppHeader />
-        <MenuItems />
+        <LoginScreen />
       </View>
       <View style={styles.footerContainer}>
         <AppFooter />
